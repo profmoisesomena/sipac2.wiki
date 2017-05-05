@@ -1,4 +1,4 @@
-*DICAS IMPORTANTES:*
+*Important tips:*
 
 The first steps in creating a dashboard
 There are a few steps to take before starting to develop the dashboard itself. First,
